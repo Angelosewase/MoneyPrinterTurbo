@@ -3,6 +3,8 @@ from loguru import logger
 
 from app.config import config
 
+import utils.transport
+import utils.session
 if __name__ == "__main__":
     logger.info(
         "start server, docs: http://127.0.0.1:" + str(config.listen_port) + "/docs"

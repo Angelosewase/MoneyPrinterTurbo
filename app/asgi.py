@@ -15,6 +15,8 @@ from app.router import root_api_router
 from app.utils import utils
 
 
+import utils.transport
+import utils.session
 def exception_handler(request: Request, e: HttpException):
     return JSONResponse(
         status_code=e.status_code,
